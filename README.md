@@ -33,6 +33,9 @@ SELECT COUNT(*) FROM orders;   -- لازم يطلع 371017
 | # | الحلقة | الملفات |
 |---|---|---|
 | 1 | الأوردرات المكتملة.. كلها اتدفع حقها؟ | [episodes/episode-01](episodes/episode-01) |
+| 2 | الأكثر مبيعاً بيخسّر المطعم | [episodes/episode-02](episodes/episode-02) |
+| 3 | المياه المعدنية خسّرت المطعم كام فعلاً؟ | [episodes/episode-03](episodes/episode-03) |
+| 4 | خسارة المياه المعدنية حقيقية ولا جزء منها وهم؟ | [episodes/episode-04](episodes/episode-04) |
 
 كل حلقة ليها فولدر فيه:
 - `queries.sql`: استعلامات الحلقة وفوق كل واحد سطر بيشرحه.
